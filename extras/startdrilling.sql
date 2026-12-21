@@ -1,0 +1,15 @@
+CREATE TABLE Rocc (
+ROCID INTEGER,
+ROCNAME TEXT,
+ROCTIMEOFMINE INTEGER,
+ROCPRICE REAL,
+ROCWEIGHT REAL
+);
+
+INSERT INTO Rocc VALUES
+(0523,'Iron Ore', 3, 1.67, 18.6 ),
+(0573, 'Lignite', 2, 7.56, 51),
+(0457, 'Plutonium-239', 10, 342000000, 85.5),
+(1584, 'Nothing', 56, 0, 0),
+(1984, 'Uranium-235', 10, 453700, 7),
+(0523,'Iron Ore', 3, 1.67, 18.6 );
